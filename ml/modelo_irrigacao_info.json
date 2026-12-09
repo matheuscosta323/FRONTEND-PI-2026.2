@@ -1,0 +1,34 @@
+{
+  "features": [
+    "temperatura",
+    "umidade_ar",
+    "umidade_solo",
+    "hora",
+    "indice_evaporacao",
+    "media_movel_temp",
+    "media_movel_solo"
+  ],
+  "metricas": [
+    {
+      "Modelo": "Regressão Logística",
+      "CV F1 Médio": 0.997,
+      "CV Desvio": 0.006,
+      "Acurácia Teste": 1.0,
+      "F1 Teste": 1.0
+    },
+    {
+      "Modelo": "Árvore de Decisão",
+      "CV F1 Médio": 0.997,
+      "CV Desvio": 0.006,
+      "Acurácia Teste": 1.0,
+      "F1 Teste": 1.0
+    },
+    {
+      "Modelo": "Random Forest",
+      "CV F1 Médio": 0.997,
+      "CV Desvio": 0.006,
+      "Acurácia Teste": 1.0,
+      "F1 Teste": 1.0
+    }
+  ]
+}

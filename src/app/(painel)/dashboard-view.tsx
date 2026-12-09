@@ -6,6 +6,7 @@ import { useAlertas } from "@/components/layout/alertas-provider";
 import { Topbar } from "@/components/layout/topbar";
 import { GraficoLinhas } from "@/components/monitoramento/grafico-linhas";
 import { KpiCard } from "@/components/monitoramento/kpi-card";
+import { CardIrrigacaoIA } from "@/components/monitoramento/card-irrigacao-ia";
 import { LinhasLotes } from "@/components/monitoramento/tabela-lotes";
 import { buscarLeituras, buscarResumo } from "@/lib/api/monitoramento";
 import { haMin, num } from "@/lib/format";
@@ -70,6 +71,8 @@ export function DashboardView() {
             </>
           )}
         </section>
+
+        <CardIrrigacaoIA />
 
         <section className="card chart-card">
           <div className="card-head">
